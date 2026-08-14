@@ -1,6 +1,6 @@
 # Unity Shader Pack
 
-A collection of ready-to-use HLSL shaders for Unity. The package includes 16 visual effects, example materials, and a demo scene so you can quickly preview and adapt each shader for your project.
+A collection of ready-to-use HLSL shaders for Unity's Universal Render Pipeline (URP). The shaders use URP Lit as their base, preserving standard URP lighting while adding 16 visual effects. Example materials and a demo scene are included so you can quickly preview and adapt each shader for your project.
 
 ![Unity Shader Pack preview](ScreenShot/ShaderPack_Preview.png)
 
@@ -14,6 +14,11 @@ A collection of ready-to-use HLSL shaders for Unity. The package includes 16 vis
 | Stencil effects | `StencilMask`, `StencilCutout` |
 
 Each shader is accompanied by an example material. A demo scene is also included at `Assets/Scenes/ShaderPack.unity`.
+
+## Requirements
+
+- A Unity project configured to use the Universal Render Pipeline (URP)
+- The Universal RP package installed in the project
 
 ## Installation
 
@@ -38,7 +43,7 @@ Assets/
 
 ## Usage
 
-Use the included materials as a starting point, or create a new material and select the shader you want to use. Adjust the exposed material properties in the Inspector to match your scene, then assign the material to a GameObject's Renderer.
+Use the included materials as a starting point, or create a new material and select the shader you want to use. Because the shaders are based on URP Lit, standard Lit material settings and scene lighting affect their appearance. Adjust the exposed material properties in the Inspector to match your scene, then assign the material to a GameObject's Renderer.
 
 > Shader appearance can vary depending on your Unity version, render pipeline, scene lighting, camera settings, and post-processing configuration. Test the effects in your target project before production use.
 
